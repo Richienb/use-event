@@ -1,0 +1,46 @@
+{
+  "name": "use-event",
+  "version": "0.0.0",
+  "description": "React Hooks for listening to events",
+  "license": "MIT",
+  "repository": "Richienb/use-event",
+  "type": "module",
+  "exports": "./dist/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "del-cli dist && tsc",
+    "test": "xo && ava && tsc && tsd",
+    "prepublishOnly": "del-cli dist && tsc"
+  },
+  "files": [
+    "dist"
+  ],
+  "types": "dist/index.d.ts",
+  "keywords": [
+    "react",
+    "event"
+  ],
+  "devDependencies": {
+    "@sindresorhus/tsconfig": "^8.0.1",
+    "@types/react": "^19.1.15",
+    "ava": "^6.4.1",
+    "ts-node": "^10.9.2",
+    "tsd": "^0.33.0",
+    "tsx": "^4.20.6",
+    "xo": "^1.2.2"
+  },
+  "peerDependencies": {
+    "react": ">=19"
+  },
+  "ava": {
+    "extensions": {
+      "ts": "module",
+      "tsx": "module"
+    },
+    "nodeArguments": [
+      "--import=ts-node/esm"
+    ]
+  }
+}
